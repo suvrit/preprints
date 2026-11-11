@@ -1,0 +1,21 @@
+{
+  "versions": [
+    {
+      "version": "v1",
+      "date": "2026-11-11",
+      "released": "2026-11-11T19:37:56+00:00",
+      "title": "Some positivity properties of Riemann $\\Xi$ under smoothing",
+      "authors": [
+        "Suvrit Sra"
+      ],
+      "pages": 35,
+      "arxiv": null,
+      "arxiv_date": null,
+      "comment": null,
+      "abstract": "We show that smoothing the zeros of the Riemann $\\Xi$-function makes it easy to establish positivity properties that are otherwise hard (as they are equivalent to the Riemann hypothesis). Specifically, we smooth each zero with a small density centered at it, and then test the impact of this smoothing on complete monotonicity (CM) of the heat sum $H(t)=\\sum_\\rho e^{-tz_\\rho^2}$ over the zeros $\\tfrac12+iz_\\rho$. A sufficiently wide density quickly implies CM of the smoothed heat sum. We bound the width (i.e., half-variance) the density needs using increasingly precise facts about the zeros. If we only use that they lie in the critical strip, half-variance $1/8$ suffices; the primes lower this width to $\\pi^2/288$; and zeros verified through height $T$ further lower it to $\\pi^2/(8\\log^2T)$ asymptotically. Ultimately, however, smoothing seems to be of limited utility: despite the CM result, the smoothed reciprocal laws of $\\Xi$ are not even log-concave, unlike the unsmoothed ones.",
+      "files": [
+        "riem-xi-smoothing-v1.pdf"
+      ]
+    }
+  ]
+}

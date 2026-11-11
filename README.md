@@ -8,8 +8,8 @@
 [![arXiv: Suvrit Sra](https://img.shields.io/badge/arXiv-Suvrit%20Sra-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/search/?searchtype=author&query=Sra%2C+Suvrit)
 [![format: PDF](https://img.shields.io/badge/format-PDF-4c566a)](#layout)
 <!-- badges:start -->
-[![papers](https://img.shields.io/badge/papers-24-0b7285)](#papers)
-[![versions](https://img.shields.io/badge/versions-26-0b7285)](#papers)
+[![papers](https://img.shields.io/badge/papers-25-0b7285)](#papers)
+[![versions](https://img.shields.io/badge/versions-27-0b7285)](#papers)
 <!-- badges:end -->
 
 <sub>Every version stays available. Every released file carries an
@@ -34,6 +34,7 @@ not arXiv's.
 <!-- release:start -->
 | Paper | Latest | Released | PDF | arXiv | Hexagon |
 |---|---|---|---|---|---|
+| [**Some positivity properties of Riemann $\Xi$ under smoothing**](preprints/riem-xi-smoothing/) | v1 | 11 November 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/riem-xi-smoothing/v1/riem-xi-smoothing-v1.pdf) | — | — |
 | [**The generalized Lax conjecture holds for mixed determinants**](preprints/eta/) | v1 | 2 November 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/eta/v1/eta-v1.pdf) | — | [2611.00117v1](https://hexagonmath.org/abs/2611.00117v1) (v1) |
 | [**On some positivity properties of the Riemann $\Xi$ function**](preprints/riem-xi/) | v3 | 2 November 2026 | [![PDF](https://img.shields.io/badge/PDF-v3-0b7285)](preprints/riem-xi/v3/riem-xi-v3.pdf) | [2611.02944v1](https://arxiv.org/abs/2611.02944v1) | [2610.00584v1](https://hexagonmath.org/abs/2610.00584v1) (v1) |
 | [**A new proof of van der Waerden's inequality, and beyond**](preprints/gurvits-lower/) | v1 | 31 October 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/gurvits-lower/v1/gurvits-lower-v1.pdf) | — | [2611.00118v1](https://hexagonmath.org/abs/2611.00118v1) (v1) |
