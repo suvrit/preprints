@@ -7,6 +7,7 @@ Suvrit Sra
 
 [![latest version](https://img.shields.io/badge/latest-v1-0b7285)](v1/)
 [![PDF](https://img.shields.io/badge/PDF-download-0b7285)](v1/riem-xi-smoothing-v1.pdf)
+[![Hexagon](https://img.shields.io/badge/Hexagon-2611.00345v1-334155)](https://hexagonmath.org/abs/2611.00345v1)
 [![OpenTimestamps proof](https://img.shields.io/badge/timestamp-OpenTimestamps-f7931a?logo=bitcoin&logoColor=white)](v1/riem-xi-smoothing-v1.pdf.ots)
 
 <sub>35 pages · v1 released 11 November 2026 · 1 version</sub>
@@ -15,7 +16,7 @@ Suvrit Sra
 
 ## v1 — 11 November 2026
 
-**Some positivity properties of Riemann $\Xi$ under smoothing** · 35 pages
+**Some positivity properties of Riemann $\Xi$ under smoothing** · 35 pages · also on Hexagon as [hexagon:2611.00345v1](https://hexagonmath.org/abs/2611.00345v1) (12 November 2026)
 
 | File | Timestamp |
 |---|---|
