@@ -11,6 +11,8 @@
       "pages": 90,
       "arxiv": null,
       "arxiv_date": null,
+      "hexagon": "2612.01823v1",
+      "hexagon_date": "2026-12-13",
       "comment": "Early release; verified by AI, human verification and polishing pending. Accompanied by PD_certificates.zip.",
       "abstract": "We prove Lieb's permanental dominance conjecture for ordinary immanants. For every Hermitian positive semidefinite matrix $A$ of order $n$ and every partition $\\lambda\\vdash n$, we show that $\\mathrm{Imm}_\\lambda(A)\\le\\chi^\\lambda(1)\\operatorname{per} A$, where $\\chi^\\lambda(1)$ is the degree of the corresponding irreducible character of $S_n$. The proof compares two normalized immanants whose Young diagrams differ by a merger of the first two rows. We express both as linear combinations of the same nonnegative quantities. In the resulting extremal comparison, only even exchange degrees $k>18p/25$ can favor the original immanant, where $p$ is the length of its first row. We use deletion estimates and Gaussian integrals over flags to bound these contributions and compare them with the gap between the merged immanant and the permanent. The proof combines independently replayable integer and rational certificates through order $13456$ with a uniform analytic argument for all larger orders.",
       "files": [

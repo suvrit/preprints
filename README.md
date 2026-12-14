@@ -34,7 +34,7 @@ not arXiv's.
 <!-- release:start -->
 | Paper | Latest | Released | PDF | arXiv | Hexagon |
 |---|---|---|---|---|---|
-| [**Lieb's permanental dominance conjecture for ordinary immanants**](preprints/lieb/) | v1 | 13 December 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/lieb/v1/lieb-v1.pdf) | — | — |
+| [**Lieb's permanental dominance conjecture for ordinary immanants**](preprints/lieb/) | v1 | 13 December 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/lieb/v1/lieb-v1.pdf) | — | [2612.01823v1](https://hexagonmath.org/abs/2612.01823v1) (v1) |
 | [**Some positivity properties of Riemann $\Xi$ under smoothing**](preprints/riem-xi-smoothing/) | v1 | 11 November 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/riem-xi-smoothing/v1/riem-xi-smoothing-v1.pdf) | — | [2611.00345v1](https://hexagonmath.org/abs/2611.00345v1) (v1) |
 | [**The generalized Lax conjecture holds for mixed determinants**](preprints/eta/) | v1 | 2 November 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/eta/v1/eta-v1.pdf) | — | [2611.00117v1](https://hexagonmath.org/abs/2611.00117v1) (v1) |
 | [**On some positivity properties of the Riemann $\Xi$ function**](preprints/riem-xi/) | v3 | 2 November 2026 | [![PDF](https://img.shields.io/badge/PDF-v3-0b7285)](preprints/riem-xi/v3/riem-xi-v3.pdf) | [2611.02944v1](https://arxiv.org/abs/2611.02944v1) | [2610.00584v1](https://hexagonmath.org/abs/2610.00584v1) (v1) |

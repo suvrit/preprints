@@ -7,6 +7,7 @@ Suvrit Sra
 
 [![latest version](https://img.shields.io/badge/latest-v1-0b7285)](v1/)
 [![PDF](https://img.shields.io/badge/PDF-download-0b7285)](v1/lieb-v1.pdf)
+[![Hexagon](https://img.shields.io/badge/Hexagon-2612.01823v1-334155)](https://hexagonmath.org/abs/2612.01823v1)
 [![OpenTimestamps proof](https://img.shields.io/badge/timestamp-OpenTimestamps-f7931a?logo=bitcoin&logoColor=white)](v1/lieb-v1.pdf.ots)
 
 <sub>90 pages · v1 released 13 December 2026 · 1 version</sub>
@@ -15,7 +16,7 @@ Suvrit Sra
 
 ## v1 — 13 December 2026
 
-**Lieb's permanental dominance conjecture for ordinary immanants** · 90 pages
+**Lieb's permanental dominance conjecture for ordinary immanants** · 90 pages · also on Hexagon as [hexagon:2612.01823v1](https://hexagonmath.org/abs/2612.01823v1) (13 December 2026)
 
 *Comment:* Early release; verified by AI, human verification and polishing pending. Accompanied by PD_certificates.zip.
 
