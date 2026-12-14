@@ -8,8 +8,8 @@
 [![arXiv: Suvrit Sra](https://img.shields.io/badge/arXiv-Suvrit%20Sra-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/search/?searchtype=author&query=Sra%2C+Suvrit)
 [![format: PDF](https://img.shields.io/badge/format-PDF-4c566a)](#layout)
 <!-- badges:start -->
-[![papers](https://img.shields.io/badge/papers-26-0b7285)](#papers)
-[![versions](https://img.shields.io/badge/versions-28-0b7285)](#papers)
+[![papers](https://img.shields.io/badge/papers-27-0b7285)](#papers)
+[![versions](https://img.shields.io/badge/versions-29-0b7285)](#papers)
 <!-- badges:end -->
 
 <sub>Every version stays available. Every released file carries an
@@ -34,6 +34,7 @@ not arXiv's.
 <!-- release:start -->
 | Paper | Latest | Released | PDF | arXiv | Hexagon |
 |---|---|---|---|---|---|
+| [**Another Short Proof of the AA Conjecture à la Turturean**](preprints/aa/) | v1 | 14 December 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/aa/v1/aa-v1.pdf) | — | — |
 | [**Lieb's permanental dominance conjecture for ordinary immanants**](preprints/lieb/) | v1 | 13 December 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/lieb/v1/lieb-v1.pdf) | — | [2612.01823v1](https://hexagonmath.org/abs/2612.01823v1) (v1) |
 | [**Some positivity properties of Riemann $\Xi$ under smoothing**](preprints/riem-xi-smoothing/) | v1 | 11 November 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/riem-xi-smoothing/v1/riem-xi-smoothing-v1.pdf) | — | [2611.00345v1](https://hexagonmath.org/abs/2611.00345v1) (v1) |
 | [**The generalized Lax conjecture holds for mixed determinants**](preprints/eta/) | v1 | 2 November 2026 | [![PDF](https://img.shields.io/badge/PDF-v1-0b7285)](preprints/eta/v1/eta-v1.pdf) | — | [2611.00117v1](https://hexagonmath.org/abs/2611.00117v1) (v1) |

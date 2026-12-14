@@ -1,0 +1,21 @@
+{
+  "versions": [
+    {
+      "version": "v1",
+      "date": "2026-12-14",
+      "released": "2026-12-14T21:05:34+00:00",
+      "title": "Another Short Proof of the AA Conjecture à la Turturean",
+      "authors": [
+        "Suvrit Sra"
+      ],
+      "pages": 4,
+      "arxiv": null,
+      "arxiv_date": null,
+      "comment": null,
+      "abstract": "We give another proof of the Aaronson–Ambainis conjecture, recently proved by Turturean. For every polynomial of degree $d\\ge1$ and variance $V$ on the Boolean cube with values in $[-1,1]$, we obtain a coordinate of influence at least $V^3/(4\\pi^8d^8)$. Starting with Turturean's determinant inequality and the idea of fractional certificates, our proof needs just two short, intuitive steps; and modulo a result of Agarwal and Ben-David, our presentation is self-contained.",
+      "files": [
+        "aa-v1.pdf"
+      ]
+    }
+  ]
+}
