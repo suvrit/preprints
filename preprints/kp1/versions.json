@@ -1,0 +1,23 @@
+{
+  "versions": [
+    {
+      "version": "v1",
+      "date": "2026-12-19",
+      "released": "2026-12-19T11:28:56+00:00",
+      "title": "Toward the Kneser–Poulsen conjecture for intersections of congruent balls",
+      "authors": [
+        "Suvrit Sra"
+      ],
+      "pages": 29,
+      "arxiv": null,
+      "arxiv_date": null,
+      "comment": null,
+      "abstract": "The Kneser–Poulsen conjecture for intersections asserts that a contraction of the centers of congruent balls does not decrease the volume of their intersection. We prove this conjecture assuming each distance between two centers strictly contracts by a factor at most $0.9855$ of its initial value. The factor $0.9925$ suffices in three dimensions, and $1-1/(14\\sqrt d)$ in all sufficiently large dimensions $d$. The proofs combine the lifting method of Bezdek and Connelly with differential inequalities for the volume of the intersection as a function of the radius, and they are computer-assisted.",
+      "files": [
+        "kp1-v1.pdf",
+        "kp1-v1-supplement.pdf",
+        "kp1-v1-certificates.zip"
+      ]
+    }
+  ]
+}

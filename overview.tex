@@ -12,7 +12,7 @@
 \newcommand{\compiledate}{\number\day~\ifcase\month\or January\or February\or March\or April\or May\or June\or July\or August\or September\or October\or November\or December\fi~\number\year}
 \definecolor{muted}{gray}{0.38}
 \definecolor{linkink}{HTML}{275B59}
-\usepackage[unicode,colorlinks=true,linkcolor=linkink,urlcolor=linkink,pdfauthor={Suvrit Sra},pdftitle={Preprints: overview},pdfsubject={27 papers}]{hyperref}
+\usepackage[unicode,colorlinks=true,linkcolor=linkink,urlcolor=linkink,pdfauthor={Suvrit Sra},pdftitle={Preprints: overview},pdfsubject={28 papers}]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlength{\emergencystretch}{1.2em}
@@ -24,7 +24,7 @@
 \fancyhead[L]{\footnotesize\scshape\color{linkink}Preprints}
 \fancyhead[C]{\footnotesize\color{muted}Last compiled on \compiledate}
 \fancyhead[R]{\footnotesize\scshape\color{linkink}Suvrit Sra}
-\fancyfoot[L]{\footnotesize\color{muted}27 papers}
+\fancyfoot[L]{\footnotesize\color{muted}28 papers}
 \fancyfoot[R]{\footnotesize\thepage\, /\,\pageref*{LastPage}}
 \renewcommand{\headrulewidth}{0.3pt}
 \renewcommand{\footrulewidth}{0pt}
@@ -66,7 +66,7 @@
 \vspace{8pt}
 \pgfornament[width=0.45\linewidth,color=linkink]{88}\par
 \vspace{6pt}
-{\small\itshape 27 papers\par}
+{\small\itshape 28 papers\par}
 \end{center}
 \vspace{7pt}
 {\small An overview of the papers released at \href{https://github.com/suvrit/preprints}{github.com/suvrit/preprints}. Except where marked, the mathematics in these papers was developed in sustained dialogue with an AI assistant (GPT Pro); none of the results is zero-shot. Claude Code was used extensively for writing, editing, and repository management. Results are grouped by subject; entry numbers do not indicate a ranking. Each summary is followed by the paper's title, linked to its latest timestamped PDF, together with its version and, where one exists, its arXiv or Hexagon identifier.\par}
@@ -81,6 +81,7 @@
 \noindent\hyperlink{subject6}{Probability}\nobreak\contentsleader\pageref*{subject6}\par\vspace{5pt}
 \noindent\hyperlink{subject7}{Optimization}\nobreak\contentsleader\pageref*{subject7}\par\vspace{5pt}
 \noindent\hyperlink{subject8}{Theoretical computer science}\nobreak\contentsleader\pageref*{subject8}\par\vspace{5pt}
+\noindent\hyperlink{subject9}{Discrete geometry}\nobreak\contentsleader\pageref*{subject9}\par\vspace{5pt}
 
 \cataloguesection{Combinatorics}{1}
 
@@ -157,6 +158,10 @@
 \cataloguesection{Theoretical computer science}{8}
 
 \resultentry{27}{Another short proof of the Aaronson--Ambainis conjecture}{Aaronson and Ambainis conjectured that every polynomial $f\colon\{-1,1\}^n\to[-1,1]$ of degree $d$ and variance $V$ has a coordinate of influence at least $c\,(V/d)^C$ for absolute constants $c,C>0$, and Turturean proved the conjecture in 2026. The paper gives a short proof with the bound $V^3/(4\pi^8d^8)$. It applies Turturean's determinant inequality to the level sets of $f$ on the subcube spanned by two independent points, and balances the resulting inequality between the variance and the mean absolute derivatives against a fractional certificate of Agarwal and Ben-David; Cauchy--Schwarz then turns a large mean absolute derivative into a large influence. A half-page parity argument proves the determinant inequality.}{\href{https://github.com/suvrit/preprints/blob/main/preprints/aa/v1/aa-v1.pdf}{Another Short Proof of the AA Conjecture \`a la Turturean}\enspace\textperiodcentered\enspace v1, 14 December 2026}
+
+\cataloguesection{Discrete geometry}{9}
+
+\resultentry{28}{The Kneser--Poulsen conjecture under strict contractions}{The Kneser--Poulsen conjecture for intersections asserts that if the centers of congruent balls in $\mathbb R^d$ move so that no distance between two centers increases, the volume of the intersection of the balls does not decrease. In every dimension $d\ge3$ it is known for at most $d+5$ balls and open in general beyond. The paper proves it whenever each distance between two centers shrinks to at most $0.9855$ times its initial value, in every dimension; $0.9925$ suffices in dimension three and $1-1/(14\sqrt d)$ in large dimensions. The lifting method of Bezdek and Connelly gives the inequality on average over the radius, and differential inequalities for the volume as a function of the radius, with a certificate checked in exact arithmetic for dimensions $3$ to $399$, turn this into the inequality at each radius. For an arbitrary contraction of at most $d+6$ balls the intersection keeps at least the fraction $\sqrt{6/(\pi e)}\approx0.838$ of its volume.}{\href{https://github.com/suvrit/preprints/blob/main/preprints/kp1/v1/kp1-v1.pdf}{Toward the Kneser--Poulsen conjecture for intersections of congruent balls}\enspace\textperiodcentered\enspace v1, 19 December 2026}
 
 \par\vspace{20pt}
 {\centering\pgfornament[width=3.2cm,color=linkink]{84}\par}
